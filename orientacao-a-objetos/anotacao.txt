@@ -1,0 +1,17 @@
+PACKAGE
+
+Os package são usados para organizar classes relacionadas em namespaces, evitando conflitos de nomes e facilitando a manutenção do código. Eles também ajudam a controlar o acesso às classes e seus membros, promovendo uma melhor estruturação do projeto.
+
+Os packages são declarados no início de um arquivo Java usando a palavra-chave "package", seguida pelo nome do package. Por exemplo:
+package com.exemplo.meuprojeto;
+
+Os nomes dos packages seguem algumas regras como:
+Devem ser únicos para evitar conflitos.
+Devem começar com letras minúsculas.
+Podem conter letras, números e underscores (_).
+Não podem conter espaços ou caracteres especiais.
+Não podem começar com números.
+
+Os packages podem ser aninhados, criando uma hierarquia de namespaces. Por exemplo:
+package com.exemplo.meuprojeto.util;
+

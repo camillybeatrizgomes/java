@@ -1,0 +1,25 @@
+package aula11_super;
+
+public class Colaborador extends Pessoa {
+    // Atributos
+    private String cargo;
+    private double salario;
+
+    // Construtor
+    public Colaborador(String nome, int idade, String cargo, double salario) {
+        // Chama o construtor da superclasse (Pessoa)
+        super(nome, idade);
+        this.cargo = cargo;
+        this.salario = salario;
+
+        // Exibe as informações
+        mensagemPessoa(); // Método da superclasse
+        mensagemColaborador(); // Método da subclasse
+    }
+
+    // Método
+    private void mensagemColaborador() {
+        System.out.println("Cargo: " + cargo);
+        System.out.println("Salário: " + salario);
+    }
+}
